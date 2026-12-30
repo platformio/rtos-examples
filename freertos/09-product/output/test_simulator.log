@@ -1,0 +1,10 @@
+# pio test -e simulator, 2026-12-30, PlatformIO Core 7.0.0a1
+Testing...
+test/test_timing/test_main.c:55: test_alarm_comes_within_250_ms	[PASSED]
+-------------- simulator:test_timing [PASSED] Took 33.84 seconds --------------
+
+=================================== SUMMARY ===================================
+Environment    Test         Status    Duration
+-------------  -----------  --------  ------------
+simulator      test_timing  PASSED    00:00:33.840
+================== 1 test cases: 1 succeeded in 00:00:33.840 ==================

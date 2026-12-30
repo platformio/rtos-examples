@@ -1,0 +1,8 @@
+# The numbers differ from run to run
+# Ran in a simulator: Renode 1.17.1, Nucleo-F767ZI, 2026-12-30, Linux x86_64
+# PlatformIO Core 6.2.0, STM32Cube F7 1.17.4, FreeRTOS-Kernel 11.3.300, ststm32 with Renode support before its release
+    53 ms  counted 128486 of 200000 visitors
+  1105 ms  counted 128489 of 200000 visitors
+  2156 ms  counted 124514 of 200000 visitors
+  3207 ms  counted 132460 of 200000 visitors
+  4258 ms  counted 120541 of 200000 visitors

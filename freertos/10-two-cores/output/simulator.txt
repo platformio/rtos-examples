@@ -1,0 +1,7 @@
+# Ran in a simulator: Renode 1.17.1, Nucleo-F767ZI, 2026-12-30, Linux x86_64
+# PlatformIO Core 6.2.0, STM32Cube F7 1.17.4, FreeRTOS-Kernel 11.3.300, ststm32 with Renode support before its release
+     1 ms  FreeRTOS uses 1 core(s)
+    58 ms  one worker:                   56 ms, 2262 primes
+   215 ms  two workers:                  57 ms, 2262 primes
+   532 ms  one worker, with a lock:     217 ms, 2262 primes
+   851 ms  two workers, with a lock:    218 ms, 2262 primes

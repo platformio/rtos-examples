@@ -1,0 +1,14 @@
+# Ran in a simulator: Renode 1.17.1, Nucleo-F767ZI, 2026-12-30, Linux x86_64
+# PlatformIO Core 6.2.0, STM32Cube F7 1.17.4, FreeRTOS-Kernel 11.3.300, ststm32 with Renode support before its release
+   502 ms  door opens, 1 press(es)
+  1502 ms  door closes
+  2502 ms  door opens, 1 press(es)
+  3502 ms  door closes
+  3502 ms  door opens, 2 press(es)
+  4502 ms  door closes
+  4902 ms  door opens, 1 press(es)
+  5902 ms  door closes
+  5902 ms  door opens, 1 press(es)
+  6902 ms  door closes
+  7402 ms  door opens, 1 press(es)
+  8402 ms  door closes

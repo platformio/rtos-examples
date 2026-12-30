@@ -1,0 +1,14 @@
+# Ran in a simulator: Renode 1.17.1, Nucleo-F767ZI, 2026-12-30, Linux x86_64
+# PlatformIO Core 6.2.0, STM32Cube F7 1.17.4, FreeRTOS-Kernel 11.3.300, ststm32 with Renode support before its release
+  5002 ms  task         state      prio   cpu  stack left
+  5003 ms  table        Running       3    0%   2800 bytes
+  5003 ms  filter       Ready         2    0%   1944 bytes
+  5003 ms  report       Ready         1    0%   1960 bytes
+  5004 ms  IDLE         Ready         0   99%    408 bytes
+  5004 ms  Tmr Svc      Blocked       6    0%    904 bytes
+ 10005 ms  task         state      prio   cpu  stack left
+ 10005 ms  table        Running       3    0%   2416 bytes
+ 10006 ms  filter       Ready         2    0%   1944 bytes
+ 10006 ms  report       Ready         1    0%   1960 bytes
+ 10007 ms  IDLE         Ready         0   99%    408 bytes
+ 10007 ms  Tmr Svc      Blocked       6    0%    904 bytes

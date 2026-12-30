@@ -1,0 +1,16 @@
+# Ran in a simulator: Renode 1.17.1, Nucleo-F767ZI, 2026-12-30, Linux x86_64
+# PlatformIO Core 6.2.0, STM32Cube F7 1.17.4, FreeRTOS-Kernel 11.3.300, ststm32 with Renode support before its release
+    21 ms  sensor: new value on the display
+   521 ms  sensor: new value on the display
+  5002 ms  task         state      prio   cpu  stack left
+  5002 ms  table        Running       2    0%   2800 bytes
+  5003 ms  IDLE         Ready         0   99%    412 bytes
+  5003 ms  Tmr Svc      Blocked       6    0%    908 bytes
+  5004 ms  menu         Blocked       1    0%   1920 bytes
+  5004 ms  sensor       Blocked       1    0%   1520 bytes
+ 10005 ms  task         state      prio   cpu  stack left
+ 10005 ms  table        Running       2    0%   2392 bytes
+ 10006 ms  IDLE         Ready         0   99%    412 bytes
+ 10006 ms  Tmr Svc      Blocked       6    0%    908 bytes
+ 10007 ms  menu         Blocked       1    0%   1920 bytes
+ 10007 ms  sensor       Blocked       1    0%   1520 bytes

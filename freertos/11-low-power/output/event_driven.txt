@@ -1,0 +1,7 @@
+# Ran in a simulator: Renode 1.17.1, Nucleo-F767ZI, 2026-12-30, Linux x86_64
+# PlatformIO Core 6.2.0, STM32Cube F7 1.17.4, FreeRTOS-Kernel 11.3.300, ststm32 with Renode support before its release
+ 10002 ms  temperature 21.0 C, woke up 130 times
+ 14002 ms  door opens
+ 20002 ms  temperature 21.1 C, woke up 130 times
+ 28002 ms  door closes
+ 30002 ms  temperature 21.0 C, woke up 130 times
