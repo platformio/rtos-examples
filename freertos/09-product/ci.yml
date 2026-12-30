@@ -1,0 +1,23 @@
+# Copy this file to .github/workflows/ci.yml in your project
+name: CI
+
+on: [push, pull_request]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.platformio/.cache
+          key: ${{ runner.os }}-pio-${{ hashFiles('**/platformio.ini') }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+      - run: pip install platformio==7.0.0
+      - run: pio test -e native -e simulator
+      - run: pio check -e simulator --fail-on-defect medium --fail-on-defect high
+      - run: pio run -e nucleo_f767zi -e esp32-s3

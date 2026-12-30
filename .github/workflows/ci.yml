@@ -1,0 +1,59 @@
+name: CI
+
+on: [push, pull_request]
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        project:
+          - 01-two-tasks
+          - 02-priorities
+          - 03-queues
+          - 04-mutexes
+          - 05-memory
+          - 06-interrupts
+          - 07-events
+          - 08-debugging
+          - 09-product
+          - 10-two-cores
+          - 11-low-power
+          - 12-memory-pools
+          - 13-kernel
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.platformio/.cache
+          key: ${{ runner.os }}-pio-${{ hashFiles('**/platformio.ini') }}
+          restore-keys: ${{ runner.os }}-pio-
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+      - run: pip install platformio
+      # native has no program of its own, only tests
+      - run: pio run -d freertos/${{ matrix.project }}
+        if: matrix.project != '09-product' && matrix.project != '12-memory-pools'
+      - run: pio run -d freertos/09-product -e simulator -e nucleo_f767zi -e esp32-s3 -e esp32-c6
+        if: matrix.project == '09-product'
+      - run: pio run -d freertos/12-memory-pools -e heap -e pool -e nucleo_l476rg_pool -e esp32-c6
+        if: matrix.project == '12-memory-pools'
+
+  simulate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+      - run: pip install platformio
+      - run: python scripts/check.py --run
+      - run: pio test -d freertos/09-product -e native -e simulator
+      - run: pio test -d freertos/12-memory-pools -e native
+      # this test must fail: a change that makes the device late
+      - run: "! pio test -d freertos/09-product -e too_slow"

@@ -1,0 +1,41 @@
+--- a/kernel/tasks.c
++++ b/kernel/tasks.c
+@@ -5211,6 +5211,14 @@
+ #endif /* configUSE_APPLICATION_TASK_TAG */
+ /*-----------------------------------------------------------*/
+ 
++/* How often each task got the processor. The tasks are numbered from 1. */
++static volatile uint32_t ulRunCounts[ 16 ];
++
++uint32_t uxTaskGetRunCount( TaskHandle_t xTask )
++{
++    return ulRunCounts[ xTask->uxTCBNumber ];
++}
++
+ #if ( configNUMBER_OF_CORES == 1 )
+     void vTaskSwitchContext( void )
+     {
+@@ -5271,6 +5279,12 @@
+             /* More details at: https://github.com/FreeRTOS/FreeRTOS-Kernel/blob/main/MISRA.md#rule-115 */
+             /* coverity[misra_c_2012_rule_11_5_violation] */
+             taskSELECT_HIGHEST_PRIORITY_TASK();
++
++            if( pxCurrentTCB->uxTCBNumber < 16U )
++            {
++                ulRunCounts[ pxCurrentTCB->uxTCBNumber ]++;
++            }
++
+             traceTASK_SWITCHED_IN();
+ 
+             /* Macro to inject port specific behaviour immediately after
+--- a/kernel/include/task.h
++++ b/kernel/include/task.h
+@@ -1092,6 +1092,8 @@
+  */
+ UBaseType_t uxTaskPriorityGet( const TaskHandle_t xTask ) PRIVILEGED_FUNCTION;
+ 
++uint32_t uxTaskGetRunCount( TaskHandle_t xTask );
++
+ /**
+  * task. h
+  * @code{c}

@@ -1,0 +1,14 @@
+# pio test -e too_slow, in the simulator, 2026-12-30, PlatformIO Core 7.0.0a1
+Testing...
+test/test_timing/test_main.c:47: test_alarm_comes_within_250_ms: Expected 970 to be less than or equal to 250	[FAILED]
+--------------- too_slow:test_timing [FAILED] Took 36.12 seconds ---------------
+
+=================================== SUMMARY ===================================
+Environment    Test         Status    Duration
+-------------  -----------  --------  ------------
+too_slow       test_timing  FAILED    00:00:36.115
+
+_____________________________ too_slow:test_timing _____________________________
+[17:31:05.3771] [INFO] usart3: [virt: 2.02s (+2.02s)] test/test_timing/test_main.c:47:test_alarm_comes_within_250_ms:FAIL: Expected 970 to be less than or equal to 250
+
+============= 1 test cases: 1 failed, 0 succeeded in 00:00:36.115 =============

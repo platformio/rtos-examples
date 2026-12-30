@@ -1,0 +1,8 @@
+# Ran in a simulator: Renode 1.17.1, Nucleo-F767ZI, 2026-12-30, Linux x86_64
+# PlatformIO Core 6.2.0, STM32Cube F7 1.17.4, FreeRTOS-Kernel 11.3.300, ststm32 with Renode support before its release
+     2 ms  low: has the lock, works 100 ms
+    12 ms  high: wants the lock
+    22 ms  middle: works 1000 ms, needs no lock
+  1022 ms  middle: finished
+  1022 ms  low: gives the lock back
+  1022 ms  high: waited 1010 ms

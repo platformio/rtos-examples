@@ -1,0 +1,16 @@
+# Ran in a simulator: Renode 1.17.1, Nucleo-F767ZI, 2026-12-29, Linux x86_64
+# PlatformIO Core 6.2.0, STM32Cube F7 1.17.4, FreeRTOS-Kernel 11.3.300, ststm32 with Renode support before its release
+     2 ms  heartbeat
+   502 ms  heartbeat
+   702 ms  temperature 21.0 C
+  1002 ms  heartbeat
+  1502 ms  heartbeat
+  2002 ms  heartbeat
+  2502 ms  heartbeat
+  2702 ms  temperature 21.1 C
+  3002 ms  heartbeat
+  3502 ms  heartbeat
+  4002 ms  heartbeat
+  4502 ms  heartbeat
+  4702 ms  temperature 21.0 C
+  5002 ms  heartbeat

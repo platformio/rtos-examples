@@ -1,0 +1,8 @@
+# pio debug -e wrong_priority, in the simulator, 2026-12-30: "continue", Ctrl+C after a few seconds, "bt"
+# The path of the library is shortened to "...". The frames of the start code are left out.
+#0  prvStop (pcReason="assertion failed", pcWhere=".../ARM_CM3/port.c", iLine=803) at .../freertos_hooks.c:41
+#1  vAssertCalled (pcFile=".../ARM_CM3/port.c", iLine=803) at .../freertos_hooks.c:54
+#2  vPortValidateInterruptPriority () at .../ARM_CM3/port.c:803
+#3  vTaskGenericNotifyGiveFromISR (...) at .../kernel/tasks.c:8344
+#4  button_pressed () at src/main.c:13
+#5  EXTI15_10_IRQHandler () at lib/board/board_stm32.c:224

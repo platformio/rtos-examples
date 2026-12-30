@@ -1,0 +1,19 @@
+# Ran in a simulator: Renode 1.17.1, Nucleo-F767ZI, 2026-12-30, Linux x86_64
+# PlatformIO Core 6.2.0, STM32Cube F7 1.17.4, FreeRTOS-Kernel 11.3.300, ststm32 with Renode support before its release
+     2 ms  reading 1: 21.0 C, 0 lost
+   152 ms  reading 2: 21.4 C, 0 lost
+   302 ms  reading 3: 21.0 C, 0 lost
+   452 ms  reading 4: 21.7 C, 0 lost
+   602 ms  reading 5: 21.1 C, 0 lost
+   752 ms  reading 6: 21.6 C, 0 lost
+   902 ms  reading 7: 21.2 C, 0 lost
+  1052 ms  reading 8: 21.9 C, 0 lost
+  2002 ms  reading 9: 21.8 C, 0 lost
+  2152 ms  reading 10: 22.2 C, 0 lost
+  2302 ms  reading 11: 21.8 C, 0 lost
+  2452 ms  reading 12: 22.5 C, 0 lost
+  2602 ms  reading 13: 21.9 C, 0 lost
+  2752 ms  reading 14: 22.4 C, 0 lost
+  2902 ms  reading 15: 22.0 C, 0 lost
+  3052 ms  reading 16: 22.7 C, 0 lost
+  4002 ms  reading 17: 22.6 C, 0 lost

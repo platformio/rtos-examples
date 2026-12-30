@@ -1,0 +1,16 @@
+# Ran in a simulator: Renode 1.17.1, Nucleo-F767ZI, 2026-12-30, Linux x86_64
+# PlatformIO Core 6.2.0, STM32Cube F7 1.17.4, FreeRTOS-Kernel 11.3.300, ststm32 with Renode support before its release
+     1 ms  start
+   902 ms  30.2 C, alarm on
+  1001 ms  heartbeat
+  2001 ms  heartbeat
+  3001 ms  heartbeat
+  3002 ms  sensor is stuck, the watchdog will restart the chip
+     1 ms  start
+     1 ms  restarted, because sensor was stuck
+   902 ms  30.2 C, alarm on
+  1001 ms  heartbeat
+  2001 ms  heartbeat
+  3001 ms  heartbeat
+  3002 ms  sensor is stuck, the watchdog will restart the chip
+     1 ms  start
